@@ -11,4 +11,40 @@ body {
 
   background-size: 22px 22px;
   margin: 0;
+
+}
+
+.all {
+  width: 55%;
+  box-sizing: border-box;
+  min-height: 90vh;
+  max-height: fit-content;
+  border: 1px solid #444444;
+  margin: 2rem auto 6rem;
+  background-color: #202127;
+}
+
+.container {
+  border: 1px solid #444444;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-between;
+}
+
+.search-cell {
+  align-self: center;
+}
+
+.tabs > * {
+  padding: 0.75rem 1rem;
+}
+
+.tabs a {
+  border-left: 1px solid #444;
+}
+
+.brand {
+  margin-right: auto;
 }
