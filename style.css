@@ -26,6 +26,7 @@ body {
   border: 0.5px solid #767996;
   margin: 2rem auto 6rem;
   background-color: #141423;
+  
 }
 
 /* Tabs */
@@ -97,4 +98,10 @@ body {
 
 .tabs a:hover {
   text-decoration: underline;
+}
+
+/* Page Content */
+
+.content {
+  margin: 1rem;
 }
