@@ -37,6 +37,12 @@
             </div>
 
         </div>
+
+        <dialog id="exitDialog">
+            <p>Are you sure you want to exit?</p>
+            <button type="button" onclick="document.getElementById('exitDialog').close()">Cancel</button>
+            <button type="button" onclick="confirmExit()">Confirm</button>
+        </dialog>
         <script src="script.js"></script>
     </body>
 </html>

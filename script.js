@@ -1,5 +1,8 @@
 function closePage() {
-    if (confirm("not going to stay longer?")) {
-        window.location.replace("https://google.com");
-    }
+    document.getElementById("exitDialog").showModal();
+}
+
+function confirmExit() {
+    document.getElementById("exitDialog").close();
+    window.location.replace("https://google.com")
 }
