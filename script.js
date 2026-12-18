@@ -1,8 +1,9 @@
-function closePage() {
-    document.getElementById("exitDialog").showModal();
+function minimize() {
+    document.querySelector(".all").classList.add('hidden');
+    document.getElementById("restore").hidden = false;
 }
 
-function confirmExit() {
-    document.getElementById("exitDialog").close();
-    window.location.replace("https://google.com")
+function restore() {
+    document.querySelector(".all").classList.remove('hidden');
+    document.getElementById("restore").hidden = true;
 }

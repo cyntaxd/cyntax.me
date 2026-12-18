@@ -23,7 +23,7 @@
                 <div>
                     <a class="tab" href="/projects/">my stuff</a>
                     <a class="tab" href="/connect/">connect</a>
-                    <p class="closeBtn" onclick="closePage()">X</p>
+                    <p class="closeBtn" onclick="minimize()">X</p>
                 </div>
             </nav>
 
@@ -37,12 +37,7 @@
             </div>
 
         </div>
-
-        <dialog id="exitDialog">
-            <p>Are you sure you want to exit?</p>
-            <button type="button" onclick="document.getElementById('exitDialog').close()">Cancel</button>
-            <button type="button" onclick="confirmExit()">Confirm</button>
-        </dialog>
+        <button id="restoreApp" onclick="restore()" aria-label="Open app"><img src="content/pfp.jpg" alt=""></button>
         <script src="script.js"></script>
     </body>
 </html>
