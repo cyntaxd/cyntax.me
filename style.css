@@ -100,6 +100,18 @@ body {
   text-decoration: underline;
 }
 
+.closeBtn {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-left: 1px solid #767996;
+}
+
+.closeBtn:hover {
+  background-color: rgb(64, 1, 1);
+}
+
 /* Page Content */
 
 .content {
