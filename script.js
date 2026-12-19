@@ -1,9 +1,16 @@
+var topPopupZIndex = 9;
+
 function minimize() {
     document.querySelector("#main").classList.add('hidden');
 }
 
 function restore() {
-    document.querySelector("#main").classList.remove('hidden');
+    openPopup(document.querySelector("#main"));
+}
+
+function openPopup(elmnt) {
+    elmnt.classList.remove('hidden');
+    elmnt.style.zIndex = ++topPopupZIndex;
 }
 
 dragElement(document.getElementById("main"));
@@ -15,6 +22,7 @@ function dragElement(elmnt) {
     function dragMouseDown(e) {
         e = e || window.event;
         if (e.button !== 0) return;
+        if (e.target.closest("input, textarea, select, button, a")) return;
         e.preventDefault();
         var rect = elmnt.getBoundingClientRect();
         elmnt.style.left = rect.left + "px";
