@@ -231,6 +231,40 @@ li {
   margin: 0.2rem 0 0.2rem 0;
 }
 
+.project {
+  width: 92%;
+  margin: 1rem auto 1rem auto;
+  padding: 10px;
+  border: 1px solid #4a4c5f;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.project:hover {
+  border: 1px solid #aaafd8;
+}
+
+.tags {
+  display: flex;
+  flex-direction: row;
+}
+
+.tag {
+  margin: 0.6rem;
+}
+
+.html {
+  border: 1px solid darkorange;
+  background-color: darkorange;
+  opacity: 0.1;
+}
+
+.project-thumbnail {
+  width: 50%;
+  height: 50%;
+}
+
 /* Additional Content */
 
 #recycleContent .tabs {
