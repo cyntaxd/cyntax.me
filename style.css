@@ -25,8 +25,7 @@ body {
   max-height: fit-content;
   border: 0.5px solid #767996;
   background-color: #141423;
-    box-shadow: 0 0 5px #767996;
-
+  box-shadow: 0 0 5px #767996;
 }
 
 #recycleContent {
@@ -152,7 +151,7 @@ body {
 }
 
 .appIcon:hover {
-  box-shadow: -3px 3px 5px #767996;
+  box-shadow: 0 0 7px #767996;
   cursor: pointer;
 }
 
@@ -187,6 +186,24 @@ body {
 
 .content {  
   margin: 1rem;
+}
+
+.about {
+  width: 85%;
+  margin: 3rem auto;
+  padding: 1rem;
+  border-top: 1px solid #767996;
+  border-bottom: 1px solid #767996;
+}
+
+.setup {
+  display: flex;
+  padding: 3rem;
+}
+
+.setup img {
+  width: 50%;
+  height: 50%;
 }
 
 /* Additional Content */
