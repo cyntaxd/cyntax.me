@@ -9,7 +9,7 @@ function restore(elmnt) {
     elmnt.style.zIndex = ++topPopupZIndex;
 }
 
-dragElement(document.querySelectorAll('.window'));
+document.querySelectorAll('.window').forEach(dragElement);
 
 function dragElement(elmnt) {
     var pos3 = 0, pos4 = 0;
