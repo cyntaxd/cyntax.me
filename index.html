@@ -43,20 +43,20 @@
         <div id="recycleContent" class="extraContent window hidden">
             <nav class="tabs">
                 <div>
-                    <p>Recycle Bin</p>
+                    <p class="tab">Recycle Bin</p>
                 </div>
                 <label class="search-cell">
                     <input type="search" placeholder="search..." aria-label="Search">
                 </label>
                 <div>
-                    <p>Main</p>
+                    <p class="tab">Main</p>
                     <p class="closeBtn" onclick="minimize(document.getElementById('recycleContent'))">X</p>
                 </div>
             </nav>
         </div>
 
         <button class="appIcon" id="restoreApp" onclick="restore(document.getElementById('main'))" aria-label="Open app"><img src="content/pfp.jpg" alt=""></button>
-        <button class="appIcon" id="openExtra" onclick="restore(document.getElementById('recycleContent'))">Open popup</button>
+        <button class="appIcon" id="openExtra" onclick="restore(document.getElementById('recycleContent'))"><img src="content/trash.png" alt=""></button>
         <script src="script.js"></script>
     </body>
 </html>
