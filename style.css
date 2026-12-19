@@ -25,7 +25,8 @@ body {
   max-height: fit-content;
   border: 0.5px solid #767996;
   background-color: #141423;
-  
+    box-shadow: 0 0 5px #767996;
+
 }
 
 #recycleContent {
@@ -36,6 +37,7 @@ body {
   max-height: fit-content;
   border: 0.5px solid #767996;
   background-color: #141423;
+  box-shadow: 0 0 5px #767996;
 }
 
 /* Tabs */
@@ -49,10 +51,6 @@ body {
   align-items: stretch;
   border-bottom: 1px solid #767996;
   cursor: default;
-}
-
-.tabs:hover {
-  cursor: pointer;
 }
 
 .tabs > div {
@@ -69,12 +67,33 @@ body {
   min-width: 0;
 }
 
+.tab {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  background: transparent;
+  text-decoration: none;
+  cursor: default;
+}
+
 .tab:hover {
+  text-decoration: underline;
   background-color: #292b3d;
 }
 
 .current {
-  border-bottom: none;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 1px 0 #141423;
+}
+
+.current:hover {
+  background-color: #141423;
+  text-decoration: none;
 }
 
 .search-cell {
@@ -105,18 +124,6 @@ body {
   cursor: pointer;
 }
 
-.tab {
-  display: flex;
-  align-items: center;
-  padding: 0.75rem 1rem;
-  color: inherit;
-  text-decoration: none;
-}
-
-.tabs a:hover {
-  text-decoration: underline;
-}
-
 .closeBtn {
   display: flex;
   align-items: center;
@@ -140,9 +147,13 @@ body {
   width: 3rem;
   height: 3rem;
   padding: 0;
-  cursor: pointer;
   border: 1px solid #767996;
   background-color: #0c0c15;
+}
+
+.appIcon:hover {
+  box-shadow: -3px 3px 5px #767996;
+  cursor: pointer;
 }
 
 .appIcon img {
