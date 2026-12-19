@@ -239,6 +239,7 @@ li {
   display: flex;
   flex-direction: row;
   justify-content: space-around;
+  transition: border-color 100ms ease;
 }
 
 .project:hover {
@@ -251,13 +252,25 @@ li {
 }
 
 .tag {
-  margin: 0.6rem;
+  margin: 0.3rem;
+  padding: 0.2rem 0.35rem;
+  border-radius: 0.2rem;
+  font-size: 70%;
 }
 
 .html {
-  border: 1px solid darkorange;
-  background-color: darkorange;
-  opacity: 0.1;
+  border: 1px solid rgb(179, 98, 0);
+  background-color: rgba(255, 140, 0, 0.15);
+}
+
+.css {
+  border: 1px solid #365f8b;
+  background-color: rgba(91, 157, 227, 0.15);
+}
+
+.js {
+  border: 1px solid #a39435;
+  background-color: rgba(240, 219, 79, 0.15);
 }
 
 .project-thumbnail {
