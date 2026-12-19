@@ -184,26 +184,49 @@ body {
 
 /* Page Content */
 
-.content {  
-  margin: 1rem;
+#content {  
+  margin: 2rem;
 }
 
 .about {
   width: 85%;
-  margin: 3rem auto;
+  margin: 3rem auto 2rem auto;
   padding: 1rem;
   border-top: 1px solid #767996;
   border-bottom: 1px solid #767996;
 }
 
 .setup {
+  width: 90%;
   display: flex;
-  padding: 3rem;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 3rem;
+  margin: 0 auto 0 auto;
+  padding: 1rem 2rem 1rem 2rem;
+  border: 1px solid #767996;
 }
 
-.setup img {
-  width: 50%;
-  height: 50%;
+.setup:hover {
+  border: 1px solid #b2b6e2;
+}
+
+.setup > div:first-child {
+  flex: 0 0 50%;
+}
+
+#setupimg {
+  width: 85%;
+  height: auto;
+}
+
+.linkicon {
+  width: 2rem;
+  height: 2rem;
+}
+
+li {
+  margin: 0.2rem 0 0.2rem 0;
 }
 
 /* Additional Content */
