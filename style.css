@@ -69,6 +69,14 @@ body {
   min-width: 0;
 }
 
+.tab:hover {
+  background-color: #292b3d;
+}
+
+.current {
+  border-bottom: none;
+}
+
 .search-cell {
   display: flex;
   border-left: 1px solid #767996;
@@ -166,7 +174,7 @@ body {
 
 /* Page Content */
 
-.content {
+.content {  
   margin: 1rem;
 }
 
