@@ -11,7 +11,7 @@
 
     </head>
     <body>
-        <div id="main">
+        <div id="main" class="window">
 
             <nav class="tabs">
                 <div>
@@ -40,8 +40,17 @@
 
         </div>
 
-        <div id="recycleContent" class="extraContent hidden">
-            <h1>popup content here later...</h1>
+        <div id="recycleContent" class="extraContent window hidden">
+            <nav class="tabs">
+                <div><p>Recycle Bin</p></div>
+            </nav>
+            <label class="search-cell">
+                <input type="search" placeholder="search..." aria-label="Search">
+            </label>
+            <div>
+                <p>Main</p>
+                <p class="closeBtn" onclick="minimize(document.getElementById('recycleContent'))">X</p>
+            </div>
         </div>
 
         <button class="appIcon" id="restoreApp" onclick="restore(document.getElementById('main'))" aria-label="Open app"><img src="content/pfp.jpg" alt=""></button>

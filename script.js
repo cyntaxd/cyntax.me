@@ -1,15 +1,15 @@
 var topPopupZIndex = 9;
 
 function minimize(elmnt) {
-    document.querySelector(elmnt).classList.add('hidden');
+    elmnt.classList.add('hidden');
 }
 
 function restore(elmnt) {
-    document.querySelector(elmnt).classList.remove('hidden');
+    elmnt.classList.remove('hidden');
     elmnt.style.zIndex = ++topPopupZIndex;
 }
 
-dragElement(document.getElementById("main"));
+dragElement(document.querySelectorAll('.window'));
 
 function dragElement(elmnt) {
     var pos3 = 0, pos4 = 0;
