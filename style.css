@@ -1,4 +1,27 @@
 /* GLOBAL */
+:root {
+  --bg-page: #0c0c15;
+  --bg-window: #141423;
+  --bg-hover: #292b3d;
+  --bg-focus: #1b1b2d;
+
+  --text-main: rgb(192, 201, 221);
+  --text-bright: rgb(227, 240, 251);
+
+  --border-muted: #767996;
+  --border-subtle: #4a4c5f;
+  --border-bright: #aaafd8;
+  
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+
+  --radius-small: 0.2rem;
+  --transition-fast: 100ms ease;
+}
+
 
 html,
 body {
