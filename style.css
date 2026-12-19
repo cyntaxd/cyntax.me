@@ -28,6 +28,16 @@ body {
   
 }
 
+#recycleContent {
+  width: 60%;
+  max-width: 60rem;
+  box-sizing: border-box;
+  min-height: 35vh;
+  max-height: fit-content;
+  border: 0.5px solid #767996;
+  background-color: #141423;
+}
+
 /* Tabs */
 
 .container {

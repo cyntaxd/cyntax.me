@@ -42,15 +42,17 @@
 
         <div id="recycleContent" class="extraContent window hidden">
             <nav class="tabs">
-                <div><p>Recycle Bin</p></div>
+                <div>
+                    <p>Recycle Bin</p>
+                </div>
+                <label class="search-cell">
+                    <input type="search" placeholder="search..." aria-label="Search">
+                </label>
+                <div>
+                    <p>Main</p>
+                    <p class="closeBtn" onclick="minimize(document.getElementById('recycleContent'))">X</p>
+                </div>
             </nav>
-            <label class="search-cell">
-                <input type="search" placeholder="search..." aria-label="Search">
-            </label>
-            <div>
-                <p>Main</p>
-                <p class="closeBtn" onclick="minimize(document.getElementById('recycleContent'))">X</p>
-            </div>
         </div>
 
         <button class="appIcon" id="restoreApp" onclick="restore(document.getElementById('main'))" aria-label="Open app"><img src="content/pfp.jpg" alt=""></button>
