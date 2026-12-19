@@ -126,10 +126,8 @@ body {
   display: none;
 }
 
-#restoreApp {
+.appIcon {
   position: absolute;
-  top: 1.3rem;
-  left: 1.3rem;
   width: 3rem;
   height: 3rem;
   padding: 0;
@@ -138,15 +136,32 @@ body {
   cursor: pointer;
 }
 
-#restoreApp img {
+.appIcon img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
+#restoreApp {
+  top: 1.3rem;
+  left: 1.3rem;
+}
+
+#openExtra {
+  top: 5.4rem;
+  left: 1.3rem;
+}
+
 /* Page Content */
 
 .content {
   margin: 1rem;
+}
+
+/* Additional Content */
+
+.extraContent {
+  position: absolute;
+  z-index: 9;
 }

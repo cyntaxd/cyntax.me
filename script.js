@@ -1,15 +1,11 @@
 var topPopupZIndex = 9;
 
-function minimize() {
-    document.querySelector("#main").classList.add('hidden');
+function minimize(elmnt) {
+    document.querySelector(elmnt).classList.add('hidden');
 }
 
-function restore() {
-    openPopup(document.querySelector("#main"));
-}
-
-function openPopup(elmnt) {
-    elmnt.classList.remove('hidden');
+function restore(elmnt) {
+    document.querySelector(elmnt).classList.remove('hidden');
     elmnt.style.zIndex = ++topPopupZIndex;
 }
 
