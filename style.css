@@ -59,6 +59,10 @@ body {
   margin: 0;
 }
 
+a {
+  color: rgb(192, 210, 221);
+}
+
 #main {
   width: 50%;
   max-width: 50rem;
@@ -317,12 +321,19 @@ li {
 }
 
 .links a {
-  display: flex;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+  background-color: var(--border-subtle);
+  border-radius: 0.1rem;
 }
 
 .link {
   width: 1.2rem;
   height: 1.2rem;
+  margin-right: var(--space-1);
 }
 
 .tag {
