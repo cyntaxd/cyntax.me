@@ -13,23 +13,23 @@
     <body>
         <div id="main" class="window">
 
-            <nav class="tabs">
+            <nav class="tabs flex">
                 <div>
-                    <p class="tab current"><strong>cyntax</strong></p>
+                    <p class="tab flex center current"><strong>cyntax</strong></p>
                 </div>
-                <label class="search-cell">
-                    <input type="search" placeholder="search..." aria-label="Search">
+                <label class="search-cell flex">
+                    <input type="search" placeholder="search..." aria-label="Search" class="w-full">
                 </label>
                 <div>
-                    <p class="tab">my stuff</p>
-                    <p class="tab">connect</p>
-                    <p class="closeBtn" onclick="minimize(document.getElementById('main'))">X</p>
+                    <p class="tab flex center">my stuff</p>
+                    <p class="tab flex center">connect</p>
+                    <p class="closeBtn flex center bold" onclick="minimize(document.getElementById('main'))">X</p>
                 </div>
             </nav>
 
             <div id="content">
                 <section class="greeting">
-                    <h1>hello human.</h1>
+                    <h1 class="bold white-text">hello human.</h1>
                     <p>just a place to showcase my creations</p>
                 </section>
                 <section class="about">
@@ -37,10 +37,10 @@
                     <p>i'm cyntax. not telling my real name, you guys don't get to have that. i'm a student who likes to work on websites and python apps. planning on doing game and browser extension development soon.</p>
                 </section> 
                 <div class="divider"></div>
-                <section class="setup">
+                <section class="setup flex row m-auto start gap-3">
                     <div>
                         <p>my super awesome setup that i almost went broke for</p>
-                        <img src="content/setup.jpg" id="setupimg" alt="setup">
+                        <img src="content/setup.jpg" id="setupimg" class="w-85" alt="setup">
                     </div>
                     <div>
                         <p><strong>specs</strong></p>
@@ -58,14 +58,14 @@
                 </section>
                 <div class="divider"></div>  
                 <section class="recents">
-                    <div class="project">
+                    <div class="project flex row around">
                         <div>
                             <h2>pears catalog</h2>
                             <p>a ripoff sears catalog for fun</p>
-                            <div class="tags">
-                                <p class="tag html">html</p>
-                                <p class="tag css">css</p>
-                                <p class="tag js">js</p>
+                            <div class="flex row">
+                                <p class="tag html-tag">html</p>
+                                <p class="tag css-tag">css</p>
+                                <p class="tag js-tag">js</p>
                             </div>    
                         </div>
                         <div>
@@ -78,7 +78,7 @@
         </div>
 
         <div id="recycleContent" class="extraContent window hidden">
-            <nav class="tabs">
+            <nav class="tabs flex center">
                 <div>
                     <p class="tab">Recycle Bin</p>
                 </div>
