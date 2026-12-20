@@ -26,6 +26,7 @@
 .center { align-items: center; }
 .start { align-items: flex-start; }
 .around { justify-content: space-around; }
+.between { justify-content: space-between; }
 .gap-3 { gap: var(--space-3); }
 .gap-4 { gap: var(--space-4); }
 .gap-5 { gap: var(--space-5); }
@@ -280,6 +281,15 @@ li {
   border: 1px solid var(--border-bright);
 }
 
+.project > div:last-child {
+  flex: 0 0 45%;
+}
+
+.project-thumbnail {
+  width: 100%;
+  height: auto;
+}
+
 .tag {
   margin: 0.3rem;
   padding: 0.2rem 0.35rem;
@@ -300,9 +310,4 @@ li {
 .js-tag {
   border: 1px solid #a39435;
   background-color: rgba(240, 219, 79, 0.15);
-}
-
-.project-thumbnail {
-  width: 50%;
-  height: 50%;
 }
