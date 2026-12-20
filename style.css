@@ -34,6 +34,7 @@
 .gap-5 { gap: var(--space-5); }
 
 .m-auto { margin-inline: auto; }
+.m-space { margin: 0 var(--content-margin); }
 .w-full { width: 100%; }
 .w-85 { width: 85%; }
 
@@ -248,13 +249,12 @@ a {
 #content {
   flex: 1;
   min-height: 0;
-  margin: var(--content-margin);
   overflow-y: auto;
   overflow-x: hidden;
 }
 
 .greeting {
-  margin: 0;
+  margin-top: 1.5rem;
 }
 
 .divider {
