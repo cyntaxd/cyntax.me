@@ -85,6 +85,29 @@ a {
   box-shadow: 0 0 5px var(--border-muted);
 }
 
+/* Scrollbar */
+
+
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  border-left: 1px solid var(--border-muted);
+  background: var(--border-subtle);
+}
+
+::-webkit-scrollbar-thumb {
+  border-left: 1px solid var(--border-muted);
+  background: var(--bg-hover);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  border-left: 1px solid var(--border-muted);
+  background: var(--bg-hover);
+}
+
 /* Tabs */
 
 .container {
@@ -244,7 +267,7 @@ a {
   min-height: 35vh;
 }
 
-/* Page Content */
+/* Main Page Content */
 
 #content {
   flex: 1;
@@ -278,6 +301,12 @@ a {
 
 #setupimg {
   height: auto;
+  transform: scale(1);
+  transition: transform 200ms ease;
+}
+
+#setupimg:hover {
+  transform: scale(1.03);
 }
 
 .linkicon {
@@ -290,6 +319,8 @@ a {
 li {
   margin: 0.2rem 0;
 }
+
+/* Projects */
 
 .project {
   width: 97%;
