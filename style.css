@@ -67,8 +67,7 @@ a {
   width: 50%;
   max-width: 50rem;
   box-sizing: border-box;
-  min-height: 90vh;
-  max-height: fit-content;
+  height: 90vh;
   border: 0.5px solid var(--border-muted);
   background-color: var(--bg-window);
   box-shadow: 0 0 5px var(--border-muted);
@@ -220,10 +219,16 @@ a {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
   box-sizing: border-box;
   border: 0.5px solid var(--border-muted);
   background-color: var(--bg-window);
   box-shadow: 0 0 5px var(--border-muted);
+}
+
+.window.hidden {
+  display: none;
 }
 
 #main {
@@ -241,7 +246,11 @@ a {
 /* Page Content */
 
 #content {
+  flex: 1;
+  min-height: 0;
   margin: var(--content-margin);
+  overflow-y: auto;
+  overflow-x: hidden;
 }
 
 .greeting {
@@ -287,6 +296,7 @@ li {
   padding: 10px;
   border: 1px solid var(--border-subtle);
   transition: border-color var(--transition-fast);
+  margin-bottom: var(--space-3);
 }
 
 .project:hover {
