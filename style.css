@@ -16,6 +16,7 @@
   --space-4: 2rem;
   --space-5: 3rem;
 
+  --content-margin: 1.5rem;
   --transition-fast: 100ms ease;
 }
 
@@ -234,12 +235,17 @@ body {
 
 /* Page Content */
 
-.greeting {  
-  margin: var(--space-4);
+#content {
+  margin: var(--content-margin);
+}
+
+.greeting {
+  margin: 0;
 }
 
 .divider {
-  width: 100%;
+  width: calc(100% + var(--content-margin) + var(--content-margin));
+  margin-inline: calc(0px - var(--content-margin));
   border-top: 1px solid var(--border-muted);
 }
 
