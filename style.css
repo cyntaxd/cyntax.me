@@ -314,6 +314,7 @@ li {
 
 .top {
   justify-content: space-between;
+  padding: var(--space-1);
 }
 
 .top h2 {
@@ -322,7 +323,7 @@ li {
 }
 
 .compact {
-  margin-top: var(--space-1);
+  margin-top: var(--space-2);
   margin-bottom: 0;
 }
 
