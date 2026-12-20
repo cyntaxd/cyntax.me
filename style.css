@@ -3,9 +3,7 @@
   --bg-page: #0c0c15;
   --bg-window: #141423;
   --bg-hover: #292b3d;
-  --bg-focus: #1b1b2d;
 
-  --text-main: rgb(192, 201, 221);
   --text-bright: rgb(227, 240, 251);
 
   --border-muted: #767996;
@@ -18,7 +16,6 @@
   --space-4: 2rem;
   --space-5: 3rem;
 
-  --radius-small: 0.2rem;
   --transition-fast: 100ms ease;
 }
 
@@ -26,19 +23,16 @@
 
 .flex { display: flex; }
 .row { flex-direction: row; }
-.column { flex-direction: column; }
 .center { align-items: center; }
 .start { align-items: flex-start; }
 .around { justify-content: space-around; }
-.between { justify-content: space-between; }
-.gap-1 { gap: 1rem; }
-.gap-2 { gap: 2rem; }
-.gap-3 { gap: 3rem; }
+.gap-3 { gap: var(--space-3); }
+.gap-4 { gap: var(--space-4); }
+.gap-5 { gap: var(--space-5); }
 
 .m-auto { margin-inline: auto; }
 .w-full { width: 100%; }
 .w-85 { width: 85%; }
-.w-92 { width: 92%; }
 
 .bold { font-weight: 700; }
 .white-text { color: rgb(227, 240, 251); }
@@ -53,12 +47,13 @@ body {
 body {
   background-color: var(--bg-page);
   background-image:
-    linear-gradient(#292b3d 1.3px, transparent 1px),
-    linear-gradient(90deg, #292b3d 1.3px, transparent 1px);
+    linear-gradient(var(--bg-hover) 1.3px, transparent 1px),
+    linear-gradient(90deg, var(--bg-hover) 1.3px, transparent 1px);
   background-size: 22px 22px;
   color: rgb(192, 210, 221);
   font-family: 'DM Sans', sans-serif;
   font-size: 0.92rem;
+  margin: 0;
 }
 
 #main {
@@ -104,7 +99,7 @@ body {
   border-left: 1px solid var(--border-muted);
 }
 
-.tabs-spacer, .search-cell {
+.search-cell {
   flex: 1;
   min-width: 0;
 }
@@ -122,7 +117,7 @@ body {
 
 .tab:hover {
   text-decoration: underline;
-  background-color: #292b3d;
+  background-color: var(--bg-hover);
   color: var(--text-bright);
 }
 
@@ -212,12 +207,28 @@ body {
 }
 
 /* Drag Menus */
-#main, #recycleContent {
+.window {
   position: absolute;
   z-index: 9;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  border: 0.5px solid var(--border-muted);
+  background-color: var(--bg-window);
+  box-shadow: 0 0 5px var(--border-muted);
+}
+
+#main {
+  width: 50%;
+  max-width: 50rem;
+  min-height: 90vh;
+}
+
+#recycleContent {
+  width: 60%;
+  max-width: 60rem;
+  min-height: 35vh;
 }
 
 /* Page Content */
@@ -262,7 +273,7 @@ li {
   margin: var(--space-3) auto;
   padding: 10px;
   border: 1px solid var(--border-subtle);
-  transition: var(--transition-fast);
+  transition: border-color var(--transition-fast);
 }
 
 .project:hover {
