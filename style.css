@@ -22,6 +22,94 @@
   --transition-fast: 100ms ease;
 }
 
+/* Flex Utilities */
+
+.flex {
+  display: flex;
+}
+
+.row {
+  flex-direction: row;
+}
+
+.column {
+  flex-direction: column;
+}
+
+.center {
+  align-items: center;
+}
+
+.start {
+  align-items: flex-start;
+}
+
+.around {
+  justify-content: space-around;
+}
+
+.between {
+  justify-content: space-between;
+}
+
+.gap-1 {
+  gap: 1rem;
+}
+
+.gap-2 {
+  gap: 2rem;
+}
+
+.gap-3 {
+  gap: 3rem;
+}
+
+/* Spacing */
+
+.m-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.m-1 {
+  margin: 1rem;
+}
+
+.m-2 {
+  margin: 2rem;
+}
+
+.p-1 {
+  padding: 1rem;
+}
+
+.p-2 {
+  padding: 2rem;
+}
+
+/* Size */
+
+.w-full {
+  width: 100%;
+}
+
+.w-85 {
+  width: 85%;
+}
+
+/* Text Styling */
+
+.bold {
+  font-weight: 700;
+}
+
+.white-text {
+  color: rgb(227, 240, 251);
+}
+
+.main-text {
+  color: rgb(192, 210, 221);
+}
 
 html,
 body {
