@@ -306,10 +306,3 @@ li {
   width: 50%;
   height: 50%;
 }
-
-/* Additional Content */
-
-.extraContent {
-  position: absolute;
-  z-index: 9;
-}
