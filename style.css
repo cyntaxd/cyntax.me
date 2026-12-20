@@ -24,6 +24,7 @@
 
 .flex { display: flex; }
 .row { flex-direction: row; }
+.column { flex-direction: column; }
 .center { align-items: center; }
 .start { align-items: flex-start; }
 .around { justify-content: space-around; }
@@ -269,6 +270,8 @@ body {
 .linkicon {
   width: var(--space-4);
   height: var(--space-4);
+  display: flex;
+  align-self: flex-end;
 }
 
 li {
@@ -276,8 +279,7 @@ li {
 }
 
 .project {
-  width: 92%;
-  margin: var(--space-3) auto;
+  width: 97%;
   padding: 10px;
   border: 1px solid var(--border-subtle);
   transition: border-color var(--transition-fast);
@@ -294,6 +296,33 @@ li {
 .project-thumbnail {
   width: 100%;
   height: auto;
+}
+
+.top {
+  justify-content: space-between;
+}
+
+.top h2 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.compact {
+  margin-top: var(--space-1);
+  margin-bottom: 0;
+}
+
+.links {
+  gap: var(--space-2);
+}
+
+.links a {
+  display: flex;
+}
+
+.link {
+  width: 1.2rem;
+  height: 1.2rem;
 }
 
 .tag {
