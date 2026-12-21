@@ -431,4 +431,6 @@ li {
 .giscus-frame {
   width: 50vh;
   height: 70vh;
+  overflow-y: scroll;
+  overflow-x: hidden;
 }
