@@ -1,4 +1,4 @@
-var topPopupZIndex = 9;
+let topPopupZIndex = 9;
 
 function minimize(elmnt) {
     elmnt.classList.add('hidden');
@@ -44,3 +44,5 @@ document.querySelectorAll('.window').forEach(function (elmnt) {
         };
     };
 });
+
+const pageData = window.pageData || {};
