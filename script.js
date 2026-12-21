@@ -60,8 +60,6 @@ tabs.forEach(function (tab) {
 
         tab.classList.add('current');
 
-        document
-            .querySelector('[data-page="' + tab.dataset.tab + '"]')
-            .classList.remove('hidden');
+        document.querySelector('[data-page="' + tab.dataset.tab + '"]').classList.remove('hidden');
     });
 });
