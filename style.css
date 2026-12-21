@@ -290,6 +290,16 @@ a {
   overflow-x: hidden;
 }
 
+.footer {
+  padding: var(--space-2) var(--space-1) var(--space-1) var(--space-2);
+  border-top: 1px solid var(--border-muted);
+  font-size: 0.8rem;
+}
+
+.footer a:hover {
+  color: var(--text-bright);
+}
+
 .greeting {
   margin-top: 1.5rem;
 }
