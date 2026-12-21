@@ -145,6 +145,7 @@ a {
   background: transparent;
   text-decoration: none;
   cursor: default;
+  transition: background-color var(--transition-fast);
 }
 
 .tab:hover {
@@ -209,6 +210,7 @@ a {
   padding: 0;
   border: 1px solid var(--border-muted);
   background-color: var(--bg-page);
+  transition: box-shadow var(--transition-fast);
 }
 
 .appIcon:hover {
