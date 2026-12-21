@@ -15,14 +15,14 @@
 
             <nav class="tabs flex">
                 <div>
-                    <p class="tab flex center current"><strong>cyntax</strong></p>
+                    <p class="tab flex center current" data-tab="home"><strong>cyntax</strong></p>
                 </div>
                 <label class="search-cell flex">
                     <input type="search" placeholder="search..." aria-label="Search" class="w-full">
                 </label>
                 <div>
-                    <p class="tab flex center">my stuff</p>
-                    <p class="tab flex center">connect</p>
+                    <p class="tab flex center" data-tab="my-stuff">my stuff</p>
+                    <p class="tab flex center" data-tab="connect">connect</p>
                     <p class="closeBtn flex center bold" onclick="minimize(document.getElementById('main'))">X</p>
                 </div>
             </nav>
@@ -105,7 +105,73 @@
                 </section>
                 
                 <section class="page-panel hidden" data-page="my-stuff">
+                    <section class="m-space">
+                        <h1 class="bold white-text">my stuff</h1>
+                        <div class="project flex row between w-full">
+                            <div class="top flex column">
+                                <div>
+                                    <h2 class="bold white-text">pears catalog</h2>
+                                    <p class="compact">a ripoff sears catalog for fun</p>
+                                    <div class="flex row compact">
+                                        <p class="tag html-tag">html</p>
+                                        <p class="tag css-tag">css</p>
+                                        <p class="tag js-tag">js</p>
+                                    </div>
+                                </div>
+                                <div class="links flex">
+                                    <a href="https://pears.cyntax.me" target="_blank" rel="noopener noreferrer" class="flex"><img src="content/extlink.png" class="link">web</a>
+                                    <a href="https://github.com/cyntaxd/pears" target="_blank" rel="noopener noreferrer" class="flex"><img src="content/github.png" class="link">github</a>
+                                </div>    
+                            </div>
+                            <div>
+                                <img src="content/pears.png" class="project-thumbnail">
+                            </div>
+                        </div>
+                        <div class="project flex row between w-full">
+                            <div class="top flex column">
+                                <div>
+                                    <h2 class="bold white-text">dpme.us</h2>
+                                    <p class="compact">my old portfolio from a few years ago</p>
+                                    <div class="flex row compact">
+                                        <p class="tag html-tag">html</p>
+                                        <p class="tag css-tag">css</p>
+                                        <p class="tag js-tag">js</p>
+                                    </div>
+                                </div>
+                                <div class="links flex">
+                                    <a href="https://dpme.cyntax.me" target="_blank" rel="noopener noreferrer" class="flex"><img src="content/extlink.png" class="link">web</a>
+                                    <a href="https://github.com/cyntaxd/dpme" target="_blank" rel="noopener noreferrer" class="flex"><img src="content/github.png" class="link">github</a>
+                                </div>    
+                            </div>
+                            <div>
+                                <img src="content/dpme.png" class="project-thumbnail">
+                            </div>
+                        </div>
+                        <div class="project flex row between w-full">
+                            <div class="top flex column">
+                                <div>
+                                    <h2 class="bold white-text">the useful website</h2>
+                                    <p class="compact">a website i made for a japanese class project (it was like about interests)... incredibly broken on anything that isn't a 27" screen</p>
+                                    <div class="flex row compact">
+                                        <p class="tag html-tag">html</p>
+                                        <p class="tag css-tag">css</p>
+                                        <p class="tag js-tag">js</p>
+                                    </div>
+                                </div>
+                                <div class="links flex">
+                                    <a href="https://tuw.cyntax.me" target="_blank" rel="noopener noreferrer" class="flex"><img src="content/extlink.png" class="link">web</a>
+                                    <a href="https://github.com/cyntaxd/tuw.cyntax.me" target="_blank" rel="noopener noreferrer" class="flex"><img src="content/github.png" class="link">github</a>
+                                </div>    
+                            </div>
+                            <div>
+                                <img src="content/tuw.png" class="project-thumbnail">
+                            </div>
+                        </div>
+                    </section>
+                </section>
 
+                <section class="page-panel hidden" data-page="connect">
+                    <h1>test</h1>
                 </section>
 
             </div>

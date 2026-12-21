@@ -41,6 +41,8 @@
 .bold { font-weight: 700; }
 .white-text { color: rgb(227, 240, 251); }
 
+.hidden { display: none; }
+
 html,
 body {
   min-height: 100%;
@@ -199,10 +201,6 @@ a {
 }
 
 /* App Icons */
-
-.hidden {
-  display: none;
-}
 
 .appIcon {
   position: absolute;

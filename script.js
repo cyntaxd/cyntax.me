@@ -45,4 +45,23 @@ document.querySelectorAll('.window').forEach(function (elmnt) {
     };
 });
 
-const pageData = window.pageData || {};
+const tabs = document.querySelectorAll('[data-tab]');
+const panels = document.querySelectorAll('[data-page]');
+
+tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+        tabs.forEach(function (item) {
+            item.classList.remove('current');
+        });
+        
+        panels.forEach(function (panel) {
+            panel.classList.add('hidden');
+        });
+
+        tab.classList.add('current');
+
+        document
+            .querySelector('[data-page="' + tab.dataset.tab + '"]')
+            .classList.remove('hidden');
+    });
+});
