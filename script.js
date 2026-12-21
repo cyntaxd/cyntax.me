@@ -63,3 +63,22 @@ tabs.forEach(function (tab) {
         document.querySelector('[data-page="' + tab.dataset.tab + '"]').classList.remove('hidden');
     });
 });
+
+const commitLink = document.getElementById('commitLink');
+
+fetch('https://api.github.com/repos/cyntaxd/cyntax.me/commits/main')
+    .then(function (response) {
+        if (!response.ok) {
+            throw new Error('GitHub commit request failed');
+        }
+
+        return response.json();
+    })
+    .then(function (commit) {
+        const shortSha = commit.sha.slice(0, 7);
+        commitLink.textContent = 'commit: ' + shortSha;
+        commitLink.href = 'https://github.com/cyntaxd/cyntax.me/commit/' + commit.sha;
+    })
+    .catch(function () {
+        commitLink.textContent = 'commit unavailable';
+    });

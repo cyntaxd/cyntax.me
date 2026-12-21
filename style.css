@@ -294,10 +294,12 @@ a {
   padding: var(--space-2) var(--space-1) var(--space-1) var(--space-2);
   border-top: 1px solid var(--border-muted);
   font-size: 0.8rem;
+  align-items: center;
 }
 
 .footer a:hover {
-  color: var(--text-bright);
+  background-color: var(--border-subtle);
+  border-radius: 0.1rem;
 }
 
 .greeting {
