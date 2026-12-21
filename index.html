@@ -178,13 +178,41 @@
                         <div class="m-space">
                             <p><strong>email:</strong> cyntaxd@outlook.com</p>
                             <p><strong>discord:</strong> cyntax.rar</p>
-                            <p>or chat using the guestbook app!</p>
+                            <p id="openChat" onclick="openApp(document.getElementById('guestbook'))" aria-label="Open Guestbook" class="bold">or chat using the guestbook app!</p>
                         </div>
                     </section>
                 </section>
 
             </div>
 
+        </div>
+
+        <div id="guestbook" class="openGuestbook window hidden">
+            <nav class="tabs flex center">
+                <div>
+                    <p class="tab">Guestbook</p>
+                </div>
+                <label class="search-cell"></label>
+                <div>
+                    <p class="tab">Main</p>
+                    <p class="closeBtn bold" onclick="minimize(document.getElementById('guestbook'))">X</p>
+                </div>
+            </nav>
+            <script src="https://giscus.app/client.js"
+                data-repo="cyntaxd/cyntax.me"
+                data-repo-id="R_kgDOWX2dQw"
+                data-category="General"
+                data-category-id="DIC_kwDOWX2dQ84DOCiV"
+                data-mapping="pathname"
+                data-strict="0"
+                data-reactions-enabled="1"
+                data-emit-metadata="0"
+                data-input-position="bottom"
+                data-theme="preferred_color_scheme"
+                data-lang="en"
+                crossorigin="anonymous"
+                async>
+            </script>
         </div>
 
         <div id="recycleContent" class="openRecycle window hidden">
@@ -196,15 +224,14 @@
                     <input type="search" placeholder="search..." aria-label="Search" class="w-full">
                 </label>
                 <div>
-                    <p class="tab">Main</p>
-                    <p class="tab">placeholder</p>
                     <p class="closeBtn bold" onclick="minimize(document.getElementById('recycleContent'))">X</p>
                 </div>
             </nav>
         </div>
 
-        <button class="appIcon" id="openMain" onclick="openApp(document.getElementById('main'))" aria-label="Open app"><img src="content/pfp.jpg" alt=""></button>
-        <button class="appIcon" id="openRecycle" onclick="openApp(document.getElementById('recycleContent'))"><img src="content/trash.png" alt=""></button>
+        <button class="appIcon" id="openMain" onclick="openApp(document.getElementById('main'))" aria-label="Open Main"><img src="content/pfp.jpg" alt=""></button>
+        <button class="appIcon" id="openChat" onclick="openApp(document.getElementById('guestbook'))" aria-label="Open Guestbook"><img src="content/chat.png" alt=""></button>
+        <button class="appIcon" id="openRecycle" onclick="openApp(document.getElementById('recycleContent'))" aria-label="Open Recycling"><img src="content/trash.png" alt=""></button>
         <script src="script.js"></script>
     </body>
 </html>
