@@ -225,13 +225,13 @@ a {
   object-fit: cover;
 }
 
-#restoreApp {
+#openMain {
   background: var(--bg-window);
   top: 1.3rem;
   left: 1.3rem;
 }
 
-#openExtra {
+#openRecycle {
   top: 5.4rem;
   left: 1.3rem;
 }

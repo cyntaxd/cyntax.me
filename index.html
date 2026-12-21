@@ -172,14 +172,22 @@
                 </section>
 
                 <section class="page-panel hidden" data-page="connect">
-                    <h1>test</h1>
+                    <section class="m-space">
+                        <h1>contact</h1>
+                        <p>want to talk or discuss things? here are a few ways you can do that</p>
+                        <div class="m-space">
+                            <p><strong>email:</strong> cyntaxd@outlook.com</p>
+                            <p><strong>discord:</strong> cyntax.rar</p>
+                            <p>or chat using the guestbook app!</p>
+                        </div>
+                    </section>
                 </section>
 
             </div>
 
         </div>
 
-        <div id="recycleContent" class="extraContent window hidden">
+        <div id="recycleContent" class="openRecycle window hidden">
             <nav class="tabs flex center">
                 <div>
                     <p class="tab">Recycle Bin</p>
@@ -195,8 +203,8 @@
             </nav>
         </div>
 
-        <button class="appIcon" id="restoreApp" onclick="restore(document.getElementById('main'))" aria-label="Open app"><img src="content/pfp.jpg" alt=""></button>
-        <button class="appIcon" id="openExtra" onclick="restore(document.getElementById('recycleContent'))"><img src="content/trash.png" alt=""></button>
+        <button class="appIcon" id="openMain" onclick="openApp(document.getElementById('main'))" aria-label="Open app"><img src="content/pfp.jpg" alt=""></button>
+        <button class="appIcon" id="openRecycle" onclick="openApp(document.getElementById('recycleContent'))"><img src="content/trash.png" alt=""></button>
         <script src="script.js"></script>
     </body>
 </html>

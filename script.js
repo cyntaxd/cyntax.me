@@ -4,7 +4,7 @@ function minimize(elmnt) {
     elmnt.classList.add('hidden');
 }
 
-function restore(elmnt) {
+function openApp(elmnt) {
     elmnt.classList.remove('hidden');
     elmnt.style.zIndex = ++topPopupZIndex;
 }
