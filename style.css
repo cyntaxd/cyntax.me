@@ -236,6 +236,15 @@ a {
   left: 1.3rem;
 }
 
+#openChat img {
+  width: 100%;
+  height: auto;
+}
+
+#openChat p {
+  cursor: pointer;
+}
+
 #openRecycle {
   top: 9.5rem;
   left: 1.3rem;
