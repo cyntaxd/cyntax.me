@@ -65,6 +65,7 @@ tabs.forEach(function (tab) {
 });
 
 const commitLink = document.getElementById('commitLink');
+const commitText = document.getElementById('commitText');
 
 fetch('https://api.github.com/repos/cyntaxd/cyntax.me/commits/main')
     .then(function (response) {
@@ -76,9 +77,9 @@ fetch('https://api.github.com/repos/cyntaxd/cyntax.me/commits/main')
     })
     .then(function (commit) {
         const shortSha = commit.sha.slice(0, 7);
-        commitLink.textContent = 'commit: ' + shortSha;
+        commitText.textContent = shortSha;
         commitLink.href = 'https://github.com/cyntaxd/cyntax.me/commit/' + commit.sha;
     })
     .catch(function () {
-        commitLink.textContent = 'commit unavailable';
+        commitText.textContent = 'commit unavailable';
     });

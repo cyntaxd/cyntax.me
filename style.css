@@ -302,6 +302,11 @@ a {
   border-radius: 0.1rem;
 }
 
+.smallerLink {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
 .greeting {
   margin-top: 1.5rem;
 }
