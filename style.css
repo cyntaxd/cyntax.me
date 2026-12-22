@@ -394,6 +394,8 @@ li {
 .projectRecycle-thumbnail {
   width: 82%;
   height: auto;
+  display: block;
+  margin-left: auto;
 }
 
 .top {
