@@ -35,6 +35,7 @@
 
 .m-auto { margin-inline: auto; }
 .m-space { margin: 0 var(--content-margin); }
+.m-cap { margin: var(--content-margin) var(--content-margin) 0 var(--content-margin); }
 .w-full { width: 100%; }
 .w-85 { width: 85%; }
 
@@ -371,6 +372,27 @@ li {
 
 .project-thumbnail {
   width: 100%;
+  height: auto;
+}
+
+.projectRecycle {
+  width: 97%;
+  padding: 10px;
+  border: 1px solid var(--border-subtle);
+  transition: border-color var(--transition-fast);
+  margin-bottom: var(--space-3);
+}
+
+.projectRecycle:hover {
+  border: 1px solid var(--border-bright);
+}
+
+.projectRecycle > div:last-child {
+  flex: 0 0 45%;
+}
+
+.projectRecycle-thumbnail {
+  width: 82%;
   height: auto;
 }
 
