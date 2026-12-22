@@ -259,7 +259,7 @@ function renderSearchResults(query) {
     if (!matches.length) {
         const empty = document.createElement('div');
         empty.className = 'search-empty';
-        empty.textContent = 'No matching content';
+        empty.textContent = 'no content found';
         mainSearchResults.appendChild(empty);
     } else {
         matches.forEach(function (match) {
