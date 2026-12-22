@@ -205,10 +205,6 @@ a {
   box-shadow: 0 0 5px var(--border-muted);
 }
 
-input:not(:placeholder-shown) {
-  border-bottom: 1px solid var(--border-muted);
-}
-
 .search-suggestion {
   display: block;
   width: 100%;
