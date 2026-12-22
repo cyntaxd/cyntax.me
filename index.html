@@ -223,6 +223,23 @@
             </script>
         </div>
 
+        <div id="arcadeContent" class="openArcade window hidden">
+            <nav class="tabs flex center">
+                <div>
+                    <p class="tab">Arcade</p>
+                </div>
+                <label class="search-cell"></label>
+                <div>
+                    <p class="closeBtn bold" onclick="minimize(document.getElementById('arcadeContent'))">X</p>
+                </div>
+            </nav>
+            <section class="m-space">
+                <h1>some fun games</h1>
+                <p>(games not made by me)</p>
+
+            </section>
+        </div> 
+
         <div id="recycleContent" class="openRecycle window hidden">
             <nav class="tabs flex center">
                 <div>
@@ -258,6 +275,7 @@
 
         <button class="appIcon" id="openMain" onclick="openApp(document.getElementById('main'))" aria-label="Open Main"><img src="content/pfp.jpg" alt=""></button>
         <button class="appIcon" id="openChat" onclick="openApp(document.getElementById('guestbook'))" aria-label="Open Guestbook"><img src="content/chat.png" alt=""></button>
+        <button class="appIcon" id="openGames" onclick="openApp(document.getElementById('arcadeContent'))" aria-label="Open Games"><img src="content/games.png" alt=""></button>
         <button class="appIcon" id="openRecycle" onclick="openApp(document.getElementById('recycleContent'))" aria-label="Open Recycling"><img src="content/trash.png" alt=""></button>
         <script src="script.js"></script>
     </body>

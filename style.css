@@ -316,8 +316,19 @@ a {
   cursor: pointer;
 }
 
-#openRecycle {
+#openGames {
   top: 9.5rem;
+  left: 1.3rem;
+}
+
+#openGames img{
+  width: 100%;
+  height: auto;
+  transform: scale(0.7);
+}
+
+#openRecycle {
+  top: 13.6rem;
   left: 1.3rem;
 }
 
@@ -350,6 +361,12 @@ a {
   width: 60%;
   max-width: 60rem;
   min-height: 35vh;
+}
+
+#arcadeContent {
+  width: 550%;
+  max-width: 55rem;
+  min-height: 40vh;
 }
 
 /* Main Page Content */
