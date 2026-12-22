@@ -201,9 +201,12 @@ a {
   z-index: 20;
   max-height: 18rem;
   overflow-y: auto;
-  border: 1px solid var(--border-muted);
   background-color: var(--bg-window);
   box-shadow: 0 0 5px var(--border-muted);
+}
+
+input:not(:placeholder-shown) {
+  border-bottom: 1px solid var(--border-muted);
 }
 
 .search-suggestion {
@@ -238,6 +241,29 @@ a {
   margin-top: 0.15rem;
   color: var(--border-bright);
   font-size: 0.75rem;
+}
+
+.search-suggestion-page {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--border-bright);
+  font-size: 0.75rem;
+}
+
+.search-suggestion-snippet {
+  display: block;
+  margin-top: 0.25rem;
+  line-height: 1.35;
+}
+
+.search-suggestion mark {
+  color: var(--text-bright);
+  background-color: #5a4b1d;
+}
+
+.search-empty {
+  padding: var(--space-2) var(--space-3);
+  color: var(--border-bright);
 }
 
 .closeBtn {
