@@ -18,7 +18,8 @@
                     <p class="tab flex center current" data-tab="home"><strong>cyntax</strong></p>
                 </div>
                 <label class="search-cell flex">
-                    <input type="search" placeholder="search..." aria-label="Search" class="w-full">
+                    <input id="mainSearch" type="search" placeholder="search..." aria-label="Search" aria-autocomplete="list" aria-controls="mainSearchResults" aria-expanded="false" autocomplete="off" class="w-full">
+                    <div id="mainSEarchResults" class="search-suggestions hiden" role="listbox" aria-label="Search Suggetsions"></div>
                 </label>
                 <div>
                     <p class="tab flex center" data-tab="my-stuff">my stuff</p>

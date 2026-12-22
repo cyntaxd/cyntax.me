@@ -83,3 +83,25 @@ fetch('https://api.github.com/repos/cyntaxd/cyntax.me/commits/main')
     .catch(function () {
         commitText.textContent = 'commit unavailable';
     });
+
+const mainSearch = document.querySelector('#main input[type="search"]');
+const mainPanels = document.querySelectorAll('#main [data-page]');
+
+mainSearch.addEventListener('input', function() {
+    const query = mainSearch.value.trim().toLowerCase();
+
+    if (!query) {
+        const currentTab = document.querySelector('#main [data-tab].current');
+
+        mainPanels.forEach(function (panel) {
+            panel.classList.toggle('hidden', panel.dataset.page !== currentTab.dataset.tab);
+        });
+
+        return;
+    }
+
+    mainPanels.forEach(function (panel) {
+        const searchableText = panel.textContent.toLowerCase();
+        panel.classList.toggle('hidden', !searchableText.includes(query));
+    });
+});
