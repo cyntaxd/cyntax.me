@@ -236,9 +236,30 @@
             <section class="m-space">
                 <h1>some fun games</h1>
                 <p>(games not made by me)</p>
-
+                <div class="games">
+                    <div class="game" onclick="openGame(document.getElementById('slope'), 'https://y8.com/embed/slope')">
+                        <img src="content/slope.png">
+                        <div class="gameInfo">
+                            <h3>Slope</h3>
+                            <p>a game about navigating your ball down an obstacle filled slope</p>
+                        </div>
+                    </div>
+            </div>
             </section>
-        </div> 
+        </div>
+
+        <div id="slope" class="window hidden">
+            <nav class="tabs flex center">
+                <div>
+                    <p class="tab">Slope</p>
+                </div>
+                <label class="search-cell"></label>
+                <div>
+                    <p class="closeBtn bold" onclick="closeGame(document.getElementById('slope'))">X</p>
+                </div>
+            </nav>
+            <div class="gameContainer"></div>
+        </div>
 
         <div id="recycleContent" class="openRecycle window hidden">
             <nav class="tabs flex center">

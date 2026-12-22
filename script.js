@@ -10,6 +10,47 @@ function openApp(elmnt) {
     elmnt.style.zIndex = ++topPopupZIndex;
 }
 
+// open close games //
+
+function getGameContainer(gameElement) {
+    const container = gameElement.querySelector('.gameContainer');
+
+    if (!container) {
+        throw new Error('The game window must contain a .gameContainer element.');
+    }
+
+    return container;
+}
+
+function openGame(gameElement, url) {
+    if (!url) {
+        throw new Error('A game URL is required.');
+    }
+
+    const container = getGameContainer(gameElement);
+    const iframe = document.createElement('iframe');
+    const title = gameElement.querySelector('.tab');
+
+    iframe.src = url;
+    iframe.title = title ? title.textContent.trim() : 'Game';
+    iframe.allow = 'fullscreen';
+    iframe.allowFullscreen = true;
+
+    container.replaceChildren(iframe);
+    openApp(gameElement);
+}
+
+function closeGame(gameElement) {
+    const container = getGameContainer(gameElement);
+    const iframe = container.querySelector('iframe');
+
+    if (iframe) {
+        iframe.src = 'about:blank';
+    }
+
+    container.replaceChildren();
+    minimize(gameElement);
+}
 
 // tab system //
 
