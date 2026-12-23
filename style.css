@@ -42,6 +42,8 @@
 .bold { font-weight: 700; }
 .white-text { color: rgb(227, 240, 251); }
 
+.pointer { cursor: pointer; }
+
 .hidden { display: none; }
 
 html,
@@ -312,8 +314,8 @@ a {
   height: auto;
 }
 
-#openChat p {
-  cursor: pointer;
+#openChat:hover {
+  text-decoration: underline;
 }
 
 #openGames {

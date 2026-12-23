@@ -11,6 +11,12 @@ function openApp(elmnt) {
     elmnt.style.zIndex = ++topPopupZIndex;
 }
 
+// email //
+
+function sendEmail() {
+    window.open('mailto:cyntaxd@outlook.com');
+}
+
 // open close games //
 
 function openGame(title, url) {
