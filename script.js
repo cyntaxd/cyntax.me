@@ -36,6 +36,14 @@ function openGame(gameElement, url) {
     iframe.allow = 'fullscreen';
     iframe.allowFullscreen = true;
 
+    const sourceLink = gameElement.querySelector('.gameSourceLink');
+
+    if (sourceLink) {
+        sourceLink.href = url;
+        sourceLink.textContent = new URL(url).hostname;
+        sourceLink.title = url;
+    }
+
     container.replaceChildren(iframe);
     openApp(gameElement);
 }

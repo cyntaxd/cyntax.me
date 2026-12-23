@@ -246,14 +246,22 @@
                             <p>a game about navigating your ball down an obstacle filled slope</p>
                         </div>
                     </div>
-            </div>
+                    <div class="game" onclick="openGame(document.getElementById('minesweeper'), 'https://nickarocho.github.io/minesweeper/')">
+                        <img src="content/minesweeper.png">
+                        <div class="gameInfo">
+                            <h3>Minesweeper</h3>
+                            <p>clear all the mines without failing once to win</p>
+                        </div>
+                    </div>
+                </div>
             </section>
+            <div class="footer">Game sources available in <a href="README.md">readme.md</a> and in the footer of the game popups</div>
         </div>
 
         <div id="slope" class="window hidden">
             <nav class="tabs flex center">
                 <div>
-                    <p class="tab">Slope</p>
+                    <p class="tab"></p>
                 </div>
                 <label class="search-cell"></label>
                 <div>
@@ -261,7 +269,12 @@
                 </div>
             </nav>
             <div class="gameContainer"></div>
+            <div class="footer gameSource">
+                Source: <a class="gameSourceLink" href="#" target="_blank" rel="noopener noreferrer">open game source</a>
+            </div>
         </div>
+
+
 
         <div id="recycleContent" class="openRecycle window hidden">
             <nav class="tabs flex center">
