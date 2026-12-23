@@ -574,7 +574,7 @@ li {
 
 /* Arcade */
 
-.games {
+.gamesContent {
   overflow-y: scroll;
   overflow-x: hidden;
 }
