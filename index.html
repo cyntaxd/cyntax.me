@@ -239,14 +239,14 @@
                     <p>(games not made by me)</p>
                 </div>
                 <div class="games flex row m-space gap-3">
-                    <div class="game" onclick="openGame(document.getElementById('slope'), 'https://y8.com/embed/slope')">
+                    <div class="game" onclick="openGame('Slope', 'https://y8.com/embed/slope')">
                         <img src="content/slope.png">
                         <div class="gameInfo">
                             <h3>Slope</h3>
                             <p>a game about navigating your ball down an obstacle filled slope</p>
                         </div>
                     </div>
-                    <div class="game" onclick="openGame(document.getElementById('minesweeper'), 'https://nickarocho.github.io/minesweeper/')">
+                    <div class="game" onclick="openGame('Minesweeper', 'https://nickarocho.github.io/minesweeper/')">
                         <img src="content/minesweeper.png">
                         <div class="gameInfo">
                             <h3>Minesweeper</h3>
@@ -258,39 +258,23 @@
             <div class="footer">Game sources available in <a href="README.md">readme.md</a> and in the footer of the game popups</div>
         </div>
 
-        <div id="slope" class="window hidden">
-            <nav class="tabs flex center">
-                <div>
-                    <p class="tab">Slope</p>
+        <template id="gamePopupTemplate">
+            <div class="window gameWindow hidden">
+                <nav class="tabs flex center">
+                    <div>
+                        <p class="tab gameTitle"></p>
+                    </div>
+                    <label class="search-cell"></label>
+                    <div>
+                        <p class="closeBtn bold" onclick="closeGame(this.closest('.gameWindow'))">X</p>
+                    </div>
+                </nav>
+                <div class="gameContainer"></div>
+                <div class="footer gameSource">
+                    Source: <a class="gameSourceLink" href="#" target="_blank" rel="noopener noreferrer">open game source</a>
                 </div>
-                <label class="search-cell"></label>
-                <div>
-                    <p class="closeBtn bold" onclick="closeGame(document.getElementById('slope'))">X</p>
-                </div>
-            </nav>
-            <div class="gameContainer"></div>
-            <div class="footer gameSource">
-                Source: <a class="gameSourceLink" href="#" target="_blank" rel="noopener noreferrer">open game source</a>
             </div>
-        </div>
-
-        <div id="minesweeper" class="window hidden">
-            <nav class="tabs flex center">
-                <div>
-                    <p class="tab">Minesweeper</p>
-                </div>
-                <label class="search-cell"></label>
-                <div>
-                    <p class="closeBtn bold" onclick="closeGame(document.getElementById('minesweeper'))">X</p>
-                </div>
-            </nav>
-            <div class="gameContainer"></div>
-            <div class="footer gameSource">
-                Source: <a class="gameSourceLink" href="#" target="_blank" rel="noopener noreferrer">open game source</a>
-            </div>
-        </div>
-
-
+        </template>
 
         <div id="recycleContent" class="openRecycle window hidden">
             <nav class="tabs flex center">

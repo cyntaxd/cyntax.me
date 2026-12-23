@@ -1,5 +1,6 @@
 // window system //
 let topPopupZIndex = 9;
+let gameWindowCount = 0;
 
 function minimize(elmnt) {
     elmnt.classList.add('hidden');
@@ -12,57 +13,65 @@ function openApp(elmnt) {
 
 // open close games //
 
-function getGameContainer(gameElement) {
-    const container = gameElement.querySelector('.gameContainer');
-
-    if (!container) {
-        throw new Error('The game window must contain a .gameContainer element.');
+function openGame(title, url) {
+    if (!title) {
+        throw new Error('A game title is required.');
     }
 
-    return container;
-}
-
-function openGame(gameElement, url) {
     if (!url) {
         throw new Error('A game URL is required.');
     }
 
-    const container = getGameContainer(gameElement);
+    const template = document.getElementById('gamePopupTemplate');
+    const gameElement = template?.content.firstElementChild?.cloneNode(true);
+
+    if (!gameElement) {
+        throw new Error('The game popup template is missing.');
+    }
+
+    const container = gameElement.querySelector('.gameContainer');
+    const titleElement = gameElement.querySelector('.gameTitle');
+    const sourceLink = gameElement.querySelector('.gameSourceLink');
     const iframe = document.createElement('iframe');
-    const title = gameElement.querySelector('.tab');
 
     iframe.src = url;
-    iframe.title = title ? title.textContent.trim() : 'Game';
+    iframe.title = title;
     iframe.allow = 'fullscreen';
     iframe.allowFullscreen = true;
 
-    const sourceLink = gameElement.querySelector('.gameSourceLink');
+    titleElement.textContent = title;
+    gameElement.id = 'gameWindow-' + ++gameWindowCount;
+    gameElement.dataset.gameTitle = title;
 
-    if (sourceLink) {
-        sourceLink.href = url;
-        sourceLink.textContent = new URL(url).hostname;
-        sourceLink.title = url;
-    }
+    sourceLink.href = url;
+    sourceLink.textContent = new URL(url).hostname;
+    sourceLink.title = url;
 
     container.replaceChildren(iframe);
+    document.body.appendChild(gameElement);
+
+    const offset = (gameWindowCount - 1) % 8 * 24;
+    gameElement.style.left = 'calc(50% + ' + offset + 'px)';
+    gameElement.style.top = 'calc(50% + ' + offset + 'px)';
+
+    setupWindowDrag(gameElement);
     openApp(gameElement);
 }
 
 function closeGame(gameElement) {
-    const container = getGameContainer(gameElement);
+    const container = gameElement.querySelector('.gameContainer');
     const iframe = container.querySelector('iframe');
 
     if (iframe) {
         iframe.src = 'about:blank';
     }
 
-    container.replaceChildren();
-    minimize(gameElement);
+    gameElement.remove();
 }
 
 // tab system //
 
-document.querySelectorAll('.window').forEach(function (elmnt) {
+function setupWindowDrag(elmnt) {
     elmnt.onmousedown = function (e) {
         if (e.button !== 0 || e.target.closest("input, textarea, select, button, a")) return;
 
@@ -90,7 +99,9 @@ document.querySelectorAll('.window').forEach(function (elmnt) {
             document.onmouseup = null;
         };
     };
-});
+}
+
+document.querySelectorAll('.window').forEach(setupWindowDrag);
 
 const tabs = document.querySelectorAll('[data-tab]');
 const panels = document.querySelectorAll('[data-page]');
