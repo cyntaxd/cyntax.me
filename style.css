@@ -571,3 +571,28 @@ li {
   overflow-y: scroll;
   overflow-x: hidden;
 }
+
+/* Arcade */
+
+.games {
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+.game {
+  border: 1px solid var(--border-subtle);
+  width: 30%;
+  height: auto;
+  transition: border var(--transition-fast);
+  cursor: pointer;
+  padding: var(--space-2);
+}
+
+.game:hover {
+  border: 1px solid var(--border-bright);
+}
+
+.game img {
+  width: 100%;
+  height: auto;
+}
