@@ -355,19 +355,6 @@ a {
   display: none;
 }
 
-.gameContainer {
-  width: min(800px, calc(100vw - 2rem));
-  aspect-ratio: 16 / 9;
-  background-color: #000;
-}
-
-.gameContainer iframe {
-  display: block;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
-
 #main {
   width: 50%;
   max-width: 50rem;
@@ -381,9 +368,29 @@ a {
 }
 
 #arcadeContent {
-  width: 550%;
+  width: 55%;
   max-width: 55rem;
   min-height: 40vh;
+}
+
+.gameWindow {
+  width: min(var(--game-width, 90vw), calc(100vw - 2rem));
+  max-width: calc(100vw - 2rem);
+  max-height: calc(100vh - 2rem);
+}
+
+.gameContainer {
+  width: 100%;
+  height: min(var(--game-height, 75vh), calc(100vh - 6rem));
+  max-height: calc(100vh - 6rem);
+  background-color: #000;
+}
+
+.gameContainer iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 /* Main Page Content */
