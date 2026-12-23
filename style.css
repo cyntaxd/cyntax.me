@@ -577,6 +577,7 @@ li {
 }
 
 .giscus-frame {
+  margin: var(--space-3);
   width: 50vh;
   height: 70vh;
   overflow-y: scroll;
