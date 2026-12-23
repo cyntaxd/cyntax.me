@@ -43,6 +43,8 @@
 .white-text { color: rgb(227, 240, 251); }
 
 .pointer { cursor: pointer; }
+.none { text-decoration: none; }
+.underline:hover { text-decoration: underline; }
 
 .hidden { display: none; }
 
