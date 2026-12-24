@@ -29,6 +29,7 @@
 .start { align-items: flex-start; }
 .around { justify-content: space-around; }
 .between { justify-content: space-between; }
+.gap-1 { gap: var(--space-1); }
 .gap-3 { gap: var(--space-3); }
 .gap-4 { gap: var(--space-4); }
 .gap-5 { gap: var(--space-5); }
@@ -416,7 +417,7 @@ a {
 
 .smallerLink {
   width: 0.9rem;
-  height: 0.9rem;
+  height: auto;
 }
 
 .greeting {
@@ -540,7 +541,7 @@ li {
 
 .link {
   width: 1.2rem;
-  height: 1.2rem;
+  height: auto;
   margin-right: var(--space-1);
 }
 
